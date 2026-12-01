@@ -23,7 +23,10 @@ phsverse_attach <- function() {
   versions <- vapply(to_load, package_version, character(1))
 
   packages <- paste0(
-    crayon::green(cli::symbol$tick), " ", crayon::blue(format(to_load)), " ",
+    crayon::green(cli::symbol$tick),
+    " ",
+    crayon::blue(format(to_load)),
+    " ",
     crayon::col_align(versions, max(crayon::col_nchar(versions)))
   )
 

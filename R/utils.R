@@ -23,7 +23,9 @@ package_version <- function(x) {
   # as happens with development packages, coerce those
   # dev version numbers to red
   if (length(version) > 3) {
-    version[4:length(version)] <- crayon::red(as.character(version[4:length(version)]))
+    version[4:length(version)] <- crayon::red(as.character(version[
+      4:length(version)
+    ]))
   }
 
   # concatenate the result
